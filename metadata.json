@@ -1,0 +1,5 @@
+{
+  "name": "Kritang Studio Salon & Spa",
+  "description": "A premium, luxury salon and spa experience redefined.",
+  "requestFramePermissions": ["geolocation"]
+}
